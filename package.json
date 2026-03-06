@@ -1,0 +1,1 @@
+{\n  "name": "RobloxForge PRO v3",\n  "version": "1.0.0",\n  "description": "A project for Roblox development using RobloxForge.",\n  "main": "index.js",\n  "scripts": {\n    "start": "node index.js"\n  },\n  "keywords": ["Roblox", "RobloxForge", "Game Development"],\n  "author": "Dayooka",\n  "license": "MIT"\n}
